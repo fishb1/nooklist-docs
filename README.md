@@ -1,2 +1,5 @@
-# nooklist-docs
-Public documentation and privacy policy for Nooklist, an offline-first home inventory app.
+# Nooklist documentation
+
+Public documentation for Nooklist, an offline-first home inventory app.
+
+- [Privacy policy](privacy-policy/)

@@ -1,6 +1,6 @@
 # Nooklist Privacy Policy
 
-Effective date: December 8, 2026
+Effective date: December 9, 2026
 
 Nooklist is an Android app for organizing an inventory of your belongings.
 This policy explains how Nooklist handles information you enter or select in
@@ -34,6 +34,19 @@ Android cloud backup has a per-app size limit and may not run or restore
 successfully. It should not be considered a guaranteed backup. For more
 information, see [Google's Android backup guidance](https://support.google.com/android/answer/2819582).
 
+## Manual backup and restore
+
+Nooklist lets you create a backup file containing your inventory data,
+currency settings, and referenced photos, and save it to a location you choose.
+You can also restore from such a file. Backups are created and restored only
+when you ask, and Nooklist does not upload them or send them to the developer.
+
+Unencrypted backups are not protected, and anyone who has the file can read
+its contents. You can optionally protect a backup with a password. The password
+cannot be recovered if you forget it. Where you save, store, or share backup
+files, and which app or service you use to do so, is your responsibility and is
+subject to that app's or service's own privacy practices.
+
 ## Storage, retention, and deletion
 
 Nooklist keeps your inventory on your device until you delete it, clear the
@@ -44,8 +57,9 @@ referenced by another item. If photo cleanup fails, the app reports the error
 and lets you retry.
 
 Clearing app storage or uninstalling Nooklist removes its local app data.
-Copies created by Android backup or device transfer may remain separately;
-manage those through your device's backup settings and backup provider.
+Copies created by Android backup, device transfer, or manual backup may remain
+separately; manage Android backups through your device's backup settings and
+backup provider, and delete manual backup files yourself.
 Deleting a photo from Nooklist does not delete the original image from your
 gallery or other apps.
 

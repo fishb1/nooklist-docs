@@ -1,6 +1,6 @@
 # Nooklist Privacy Policy
 
-Effective date: December 9, 2026
+Effective date: December 10, 2026
 
 Nooklist is an Android app for organizing an inventory of your belongings.
 This policy explains how Nooklist handles information you enter or select in
@@ -23,16 +23,12 @@ may handle data according to its own privacy practices.
 
 ## Android backup and device transfer
 
-Android may back up Nooklist's app data, including inventory information,
-photos, and preferences, to your Google account or transfer it to another
-device. This depends on your device, settings, and available backup services.
-Google or your device's backup provider handles that backup or transfer under
-its own terms and privacy practices; the Nooklist developer does not receive
-the backup.
-
-Android cloud backup has a per-app size limit and may not run or restore
-successfully. It should not be considered a guaranteed backup. For more
-information, see [Google's Android backup guidance](https://support.google.com/android/answer/2819582).
+Nooklist disables Android cloud backup and permits supported Android
+device-to-device transfers of app data, including inventory information,
+photos, and preferences. Transfer availability depends on your devices and
+settings and is not guaranteed. The Nooklist developer does not receive the
+transferred data. Backups made under an earlier version of this policy may
+still exist separately.
 
 ## Manual backup and restore
 
@@ -78,4 +74,4 @@ of this page will be updated when the policy changes.
 ## Contact
 
 For privacy questions, contact **Nikolai Sinelnikov** at 
-**n.sinelnikov.se@gmail.com**.
+**nooklist.support@gmail.com**.

@@ -1,6 +1,6 @@
 # Nooklist Privacy Policy
 
-Effective date: December 10, 2026
+Effective date: December 17, 2026
 
 Nooklist is an Android app for organizing an inventory of your belongings.
 This policy explains how Nooklist handles information you enter or select in
@@ -65,6 +65,13 @@ Nooklist stores its data in Android app-private storage, which is normally
 protected from access by other apps by Android's application isolation.
 Device security and backups also depend on your device, account, and settings.
 No storage or backup method is guaranteed to be completely secure.
+
+## Availability and responsibility
+
+Nooklist is provided free of charge and is not a guarantee against data loss.
+Keep a separate manual backup before switching, resetting, or reinstalling a
+device. The developer is not responsible for lost data or damage caused by
+using or restoring the app.
 
 ## Changes to this policy
 
